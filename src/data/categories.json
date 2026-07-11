@@ -1,0 +1,12 @@
+[
+  { "id": "cat-1", "name": "Web Development", "icon": "Code2", "coursesCount": 342 },
+  { "id": "cat-2", "name": "Data Science", "icon": "BarChart3", "coursesCount": 218 },
+  { "id": "cat-3", "name": "UI/UX Design", "icon": "PenTool", "coursesCount": 156 },
+  { "id": "cat-4", "name": "Business", "icon": "Briefcase", "coursesCount": 289 },
+  { "id": "cat-5", "name": "Marketing", "icon": "Megaphone", "coursesCount": 174 },
+  { "id": "cat-6", "name": "Photography", "icon": "Camera", "coursesCount": 98 },
+  { "id": "cat-7", "name": "Mobile Development", "icon": "Smartphone", "coursesCount": 132 },
+  { "id": "cat-8", "name": "Cloud & DevOps", "icon": "Cloud", "coursesCount": 121 },
+  { "id": "cat-9", "name": "Music Production", "icon": "Music2", "coursesCount": 76 },
+  { "id": "cat-10", "name": "Personal Growth", "icon": "Sparkles", "coursesCount": 145 }
+]

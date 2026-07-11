@@ -1,0 +1,32 @@
+[
+  {
+    "id": "faq-1",
+    "question": "How long do I have access to a course after enrolling?",
+    "answer": "Once you enroll, you get lifetime access to that course, including all future updates to its content, on both desktop and mobile."
+  },
+  {
+    "id": "faq-2",
+    "question": "Do I get a certificate after completing a course?",
+    "answer": "Yes. You'll receive a verified certificate of completion for every course you finish, which you can add to your LinkedIn profile or resume."
+  },
+  {
+    "id": "faq-3",
+    "question": "Can I access courses on my phone or tablet?",
+    "answer": "Absolutely. Skillbridge works on any device with a browser, and lectures can be downloaded for offline viewing in the mobile app."
+  },
+  {
+    "id": "faq-4",
+    "question": "What if I'm not satisfied with a course?",
+    "answer": "We offer a 30-day money-back guarantee on every paid course, no questions asked."
+  },
+  {
+    "id": "faq-5",
+    "question": "Do instructors respond to student questions?",
+    "answer": "Yes, every course includes a Q&A section where instructors and teaching assistants respond within 48 hours."
+  },
+  {
+    "id": "faq-6",
+    "question": "Are there any prerequisites to start learning?",
+    "answer": "Most beginner courses have no prerequisites. Course pages list any recommended background knowledge under Course Overview."
+  }
+]

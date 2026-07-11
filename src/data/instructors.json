@@ -1,0 +1,62 @@
+[
+  {
+    "id": "inst-1",
+    "name": "Elena Marsh",
+    "designation": "Senior Frontend Engineer, ex-Google",
+    "avatar": "https://i.pravatar.cc/150?img=47",
+    "rating": 4.9,
+    "studentsCount": 84210,
+    "coursesCount": 12,
+    "bio": "Elena has spent a decade building interfaces used by millions and now teaches the craft of frontend engineering from first principles."
+  },
+  {
+    "id": "inst-2",
+    "name": "Marcus Chen",
+    "designation": "Data Science Lead, Vantage Analytics",
+    "avatar": "https://i.pravatar.cc/150?img=12",
+    "rating": 4.8,
+    "studentsCount": 61340,
+    "coursesCount": 9,
+    "bio": "Marcus turns dense statistical concepts into practical, hands-on projects grounded in real business data."
+  },
+  {
+    "id": "inst-3",
+    "name": "Priya Nair",
+    "designation": "Product Design Director",
+    "avatar": "https://i.pravatar.cc/150?img=32",
+    "rating": 4.9,
+    "studentsCount": 47820,
+    "coursesCount": 7,
+    "bio": "Priya has led design teams at three startups and teaches design systems, research methods, and portfolio craft."
+  },
+  {
+    "id": "inst-4",
+    "name": "David Okafor",
+    "designation": "Growth Marketing Consultant",
+    "avatar": "https://i.pravatar.cc/150?img=15",
+    "rating": 4.7,
+    "studentsCount": 39150,
+    "coursesCount": 11,
+    "bio": "David has run acquisition for consumer apps at every stage, from zero to IPO, and teaches what actually moves the needle."
+  },
+  {
+    "id": "inst-5",
+    "name": "Sofia Ricci",
+    "designation": "Cloud Solutions Architect, AWS Certified",
+    "avatar": "https://i.pravatar.cc/150?img=25",
+    "rating": 4.8,
+    "studentsCount": 52690,
+    "coursesCount": 8,
+    "bio": "Sofia designs resilient cloud infrastructure for enterprise clients and breaks it down into approachable, project-based lessons."
+  },
+  {
+    "id": "inst-6",
+    "name": "James Whitfield",
+    "designation": "Full-Stack Developer & Author",
+    "avatar": "https://i.pravatar.cc/150?img=53",
+    "rating": 4.9,
+    "studentsCount": 93400,
+    "coursesCount": 15,
+    "bio": "James has written two best-selling programming books and built the curriculum from the ground up around real projects."
+  }
+]

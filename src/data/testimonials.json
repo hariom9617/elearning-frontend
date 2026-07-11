@@ -1,0 +1,50 @@
+[
+  {
+    "id": "test-1",
+    "name": "Rachel Adams",
+    "role": "Frontend Developer at Stripe",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "quote": "I went from knowing basic HTML to shipping production React code in twelve weeks. The project-based structure made all the difference.",
+    "rating": 5
+  },
+  {
+    "id": "test-2",
+    "name": "Daniel Osei",
+    "role": "Data Analyst at Klarna",
+    "avatar": "https://i.pravatar.cc/150?img=8",
+    "quote": "The data science track is genuinely rigorous. I use what I learned here every single day at work.",
+    "rating": 5
+  },
+  {
+    "id": "test-3",
+    "name": "Mei Lin",
+    "role": "Product Designer, Freelance",
+    "avatar": "https://i.pravatar.cc/150?img=9",
+    "quote": "Priya's design course gave me the confidence and portfolio I needed to go fully freelance within six months.",
+    "rating": 5
+  },
+  {
+    "id": "test-4",
+    "name": "Owen Brady",
+    "role": "Marketing Manager at Notion",
+    "avatar": "https://i.pravatar.cc/150?img=14",
+    "quote": "Practical, current, and taught by someone who actually does the work. Exactly what I was looking for.",
+    "rating": 4
+  },
+  {
+    "id": "test-5",
+    "name": "Sara Hidalgo",
+    "role": "Cloud Engineer at Datadog",
+    "avatar": "https://i.pravatar.cc/150?img=20",
+    "quote": "Passed my AWS certification on the first attempt thanks to how the labs mirrored the real exam scenarios.",
+    "rating": 5
+  },
+  {
+    "id": "test-6",
+    "name": "Liam Foster",
+    "role": "Founder, Foster Studio",
+    "avatar": "https://i.pravatar.cc/150?img=22",
+    "quote": "The photography business module alone paid for the course within my first two client bookings.",
+    "rating": 4
+  }
+]

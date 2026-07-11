@@ -1,0 +1,3562 @@
+[
+  {
+    "id": "course-1",
+    "slug": "the-complete-react-developer-course",
+    "title": "The Complete React Developer Course",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "thumbnail": "https://picsum.photos/seed/react-course/600/400",
+    "banner": "https://picsum.photos/seed/react-course-banner/1200/500",
+    "instructorId": "inst-1",
+    "rating": 4.5,
+    "reviewsCount": 120,
+    "studentsCount": 3200,
+    "duration": "25h 54m",
+    "lecturesCount": 42,
+    "price": 2499,
+    "originalPrice": 4999,
+    "bestseller": true,
+    "status": "Draft",
+    "updatedAt": "2026-05-11",
+    "overview": "Build production-grade React applications from the ground up. This course covers hooks, state management, routing, testing, and deployment through five real-world projects.",
+    "outcomes": [
+      "Build and deploy full React applications with confidence",
+      "Master hooks, context, and modern state management",
+      "Write component tests with React Testing Library",
+      "Understand performance optimization and code splitting",
+      "Work comfortably with TypeScript in React projects"
+    ],
+    "curriculum": [
+      {
+        "id": "course-1-sec-1",
+        "title": "Getting Started with React",
+        "lectures": [
+          {
+            "id": "course-1-sec-1-lec-1",
+            "title": "Getting Started with React – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-1-sec-1-lec-2",
+            "title": "Getting Started with React – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-1-lec-3",
+            "title": "Getting Started with React – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-1-lec-4",
+            "title": "Getting Started with React – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-1-lec-5",
+            "title": "Getting Started with React – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-1-lec-6",
+            "title": "Getting Started with React – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-1-sec-2",
+        "title": "Components, Props & State",
+        "lectures": [
+          {
+            "id": "course-1-sec-2-lec-1",
+            "title": "Components, Props & State – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-2-lec-2",
+            "title": "Components, Props & State – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-2-lec-3",
+            "title": "Components, Props & State – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-2-lec-4",
+            "title": "Components, Props & State – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-2-lec-5",
+            "title": "Components, Props & State – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-2-lec-6",
+            "title": "Components, Props & State – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-2-lec-7",
+            "title": "Components, Props & State – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-2-lec-8",
+            "title": "Components, Props & State – Part 8",
+            "duration": "13 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-1-sec-3",
+        "title": "Hooks in Depth",
+        "lectures": [
+          {
+            "id": "course-1-sec-3-lec-1",
+            "title": "Hooks in Depth – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-3-lec-2",
+            "title": "Hooks in Depth – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-3-lec-3",
+            "title": "Hooks in Depth – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-3-lec-4",
+            "title": "Hooks in Depth – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-3-lec-5",
+            "title": "Hooks in Depth – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-3-lec-6",
+            "title": "Hooks in Depth – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-3-lec-7",
+            "title": "Hooks in Depth – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-3-lec-8",
+            "title": "Hooks in Depth – Part 8",
+            "duration": "13 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-3-lec-9",
+            "title": "Hooks in Depth – Part 9",
+            "duration": "16 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-3-lec-10",
+            "title": "Hooks in Depth – Part 10",
+            "duration": "19 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-1-sec-4",
+        "title": "Routing with React Router",
+        "lectures": [
+          {
+            "id": "course-1-sec-4-lec-1",
+            "title": "Routing with React Router – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-4-lec-2",
+            "title": "Routing with React Router – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-4-lec-3",
+            "title": "Routing with React Router – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-4-lec-4",
+            "title": "Routing with React Router – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-4-lec-5",
+            "title": "Routing with React Router – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-1-sec-5",
+        "title": "State Management at Scale",
+        "lectures": [
+          {
+            "id": "course-1-sec-5-lec-1",
+            "title": "State Management at Scale – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-5-lec-2",
+            "title": "State Management at Scale – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-5-lec-3",
+            "title": "State Management at Scale – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-5-lec-4",
+            "title": "State Management at Scale – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-5-lec-5",
+            "title": "State Management at Scale – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-5-lec-6",
+            "title": "State Management at Scale – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-5-lec-7",
+            "title": "State Management at Scale – Part 7",
+            "duration": "10 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-1-sec-6",
+        "title": "Testing & Deployment",
+        "lectures": [
+          {
+            "id": "course-1-sec-6-lec-1",
+            "title": "Testing & Deployment – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-6-lec-2",
+            "title": "Testing & Deployment – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-6-lec-3",
+            "title": "Testing & Deployment – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-6-lec-4",
+            "title": "Testing & Deployment – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-6-lec-5",
+            "title": "Testing & Deployment – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-1-sec-6-lec-6",
+            "title": "Testing & Deployment – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "25 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-1-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=1",
+        "rating": 4,
+        "date": "2026-01-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-1-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=2",
+        "rating": 5,
+        "date": "2026-02-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-1-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=3",
+        "rating": 4,
+        "date": "2026-03-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-1-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=4",
+        "rating": 5,
+        "date": "2026-04-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-1-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=5",
+        "rating": 4,
+        "date": "2026-05-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-2",
+    "slug": "python-for-data-science-and-machine-learning",
+    "title": "Python for Data Science and Machine Learning",
+    "category": "Data Science",
+    "level": "Beginner",
+    "thumbnail": "https://picsum.photos/seed/python-ds/600/400",
+    "banner": "https://picsum.photos/seed/python-ds-banner/1200/500",
+    "instructorId": "inst-2",
+    "rating": 4.7,
+    "reviewsCount": 167,
+    "studentsCount": 3811,
+    "duration": "25h 47m",
+    "lecturesCount": 41,
+    "price": 2999,
+    "originalPrice": 5499,
+    "bestseller": false,
+    "status": "Published",
+    "updatedAt": "2026-05-12",
+    "overview": "Go from zero to building your own machine learning models. Learn NumPy, Pandas, visualization, and scikit-learn through hands-on notebooks and case studies.",
+    "outcomes": [
+      "Manipulate and clean real-world datasets with Pandas",
+      "Visualize data using Matplotlib and Seaborn",
+      "Build and evaluate machine learning models",
+      "Understand core statistics behind data science",
+      "Complete three portfolio-ready capstone projects"
+    ],
+    "curriculum": [
+      {
+        "id": "course-2-sec-1",
+        "title": "Python Fundamentals Refresher",
+        "lectures": [
+          {
+            "id": "course-2-sec-1-lec-1",
+            "title": "Python Fundamentals Refresher – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-2-sec-1-lec-2",
+            "title": "Python Fundamentals Refresher – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-1-lec-3",
+            "title": "Python Fundamentals Refresher – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-1-lec-4",
+            "title": "Python Fundamentals Refresher – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-1-lec-5",
+            "title": "Python Fundamentals Refresher – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-2-sec-2",
+        "title": "NumPy & Pandas Deep Dive",
+        "lectures": [
+          {
+            "id": "course-2-sec-2-lec-1",
+            "title": "NumPy & Pandas Deep Dive – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-2-lec-2",
+            "title": "NumPy & Pandas Deep Dive – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-2-lec-3",
+            "title": "NumPy & Pandas Deep Dive – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-2-lec-4",
+            "title": "NumPy & Pandas Deep Dive – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-2-lec-5",
+            "title": "NumPy & Pandas Deep Dive – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-2-lec-6",
+            "title": "NumPy & Pandas Deep Dive – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-2-lec-7",
+            "title": "NumPy & Pandas Deep Dive – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-2-lec-8",
+            "title": "NumPy & Pandas Deep Dive – Part 8",
+            "duration": "13 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-2-lec-9",
+            "title": "NumPy & Pandas Deep Dive – Part 9",
+            "duration": "16 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-2-sec-3",
+        "title": "Data Visualization",
+        "lectures": [
+          {
+            "id": "course-2-sec-3-lec-1",
+            "title": "Data Visualization – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-3-lec-2",
+            "title": "Data Visualization – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-3-lec-3",
+            "title": "Data Visualization – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-3-lec-4",
+            "title": "Data Visualization – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-3-lec-5",
+            "title": "Data Visualization – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-3-lec-6",
+            "title": "Data Visualization – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-2-sec-4",
+        "title": "Statistics for Data Science",
+        "lectures": [
+          {
+            "id": "course-2-sec-4-lec-1",
+            "title": "Statistics for Data Science – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-4-lec-2",
+            "title": "Statistics for Data Science – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-4-lec-3",
+            "title": "Statistics for Data Science – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-4-lec-4",
+            "title": "Statistics for Data Science – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-4-lec-5",
+            "title": "Statistics for Data Science – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-4-lec-6",
+            "title": "Statistics for Data Science – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-4-lec-7",
+            "title": "Statistics for Data Science – Part 7",
+            "duration": "10 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-2-sec-5",
+        "title": "Machine Learning with Scikit-Learn",
+        "lectures": [
+          {
+            "id": "course-2-sec-5-lec-1",
+            "title": "Machine Learning with Scikit-Learn – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-5-lec-2",
+            "title": "Machine Learning with Scikit-Learn – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-5-lec-3",
+            "title": "Machine Learning with Scikit-Learn – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-5-lec-4",
+            "title": "Machine Learning with Scikit-Learn – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-5-lec-5",
+            "title": "Machine Learning with Scikit-Learn – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-5-lec-6",
+            "title": "Machine Learning with Scikit-Learn – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-5-lec-7",
+            "title": "Machine Learning with Scikit-Learn – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-5-lec-8",
+            "title": "Machine Learning with Scikit-Learn – Part 8",
+            "duration": "13 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-5-lec-9",
+            "title": "Machine Learning with Scikit-Learn – Part 9",
+            "duration": "16 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-5-lec-10",
+            "title": "Machine Learning with Scikit-Learn – Part 10",
+            "duration": "19 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-2-sec-6",
+        "title": "Capstone Projects",
+        "lectures": [
+          {
+            "id": "course-2-sec-6-lec-1",
+            "title": "Capstone Projects – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-6-lec-2",
+            "title": "Capstone Projects – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-6-lec-3",
+            "title": "Capstone Projects – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-2-sec-6-lec-4",
+            "title": "Capstone Projects – Part 4",
+            "duration": "15 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "25 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-2-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=6",
+        "rating": 5,
+        "date": "2026-02-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-2-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=7",
+        "rating": 4,
+        "date": "2026-03-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-2-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=8",
+        "rating": 5,
+        "date": "2026-04-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-2-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=9",
+        "rating": 4,
+        "date": "2026-05-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-2-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=10",
+        "rating": 5,
+        "date": "2026-06-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-3",
+    "slug": "ui-ux-design-masterclass-figma-to-portfolio",
+    "title": "UI/UX Design Masterclass: Figma to Portfolio",
+    "category": "UI/UX Design",
+    "level": "Beginner",
+    "thumbnail": "https://picsum.photos/seed/uiux-figma/600/400",
+    "banner": "https://picsum.photos/seed/uiux-figma-banner/1200/500",
+    "instructorId": "inst-3",
+    "rating": 4.9,
+    "reviewsCount": 214,
+    "studentsCount": 4422,
+    "duration": "18h 30m",
+    "lecturesCount": 30,
+    "price": 1999,
+    "originalPrice": 3999,
+    "bestseller": false,
+    "status": "Published",
+    "updatedAt": "2026-05-13",
+    "overview": "Learn the full product design process, from research and wireframes to high-fidelity prototypes in Figma, and finish with a portfolio case study.",
+    "outcomes": [
+      "Conduct user research and build personas",
+      "Design wireframes, mockups, and interactive prototypes",
+      "Build and maintain a scalable design system",
+      "Present a polished case study for your portfolio"
+    ],
+    "curriculum": [
+      {
+        "id": "course-3-sec-1",
+        "title": "Design Thinking & Research",
+        "lectures": [
+          {
+            "id": "course-3-sec-1-lec-1",
+            "title": "Design Thinking & Research – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-3-sec-1-lec-2",
+            "title": "Design Thinking & Research – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-1-lec-3",
+            "title": "Design Thinking & Research – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-1-lec-4",
+            "title": "Design Thinking & Research – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-1-lec-5",
+            "title": "Design Thinking & Research – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-1-lec-6",
+            "title": "Design Thinking & Research – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-3-sec-2",
+        "title": "Wireframing Fundamentals",
+        "lectures": [
+          {
+            "id": "course-3-sec-2-lec-1",
+            "title": "Wireframing Fundamentals – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-2-lec-2",
+            "title": "Wireframing Fundamentals – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-2-lec-3",
+            "title": "Wireframing Fundamentals – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-2-lec-4",
+            "title": "Wireframing Fundamentals – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-2-lec-5",
+            "title": "Wireframing Fundamentals – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-3-sec-3",
+        "title": "Visual Design & Design Systems",
+        "lectures": [
+          {
+            "id": "course-3-sec-3-lec-1",
+            "title": "Visual Design & Design Systems – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-3-lec-2",
+            "title": "Visual Design & Design Systems – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-3-lec-3",
+            "title": "Visual Design & Design Systems – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-3-lec-4",
+            "title": "Visual Design & Design Systems – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-3-lec-5",
+            "title": "Visual Design & Design Systems – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-3-lec-6",
+            "title": "Visual Design & Design Systems – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-3-lec-7",
+            "title": "Visual Design & Design Systems – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-3-lec-8",
+            "title": "Visual Design & Design Systems – Part 8",
+            "duration": "13 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-3-sec-4",
+        "title": "Prototyping in Figma",
+        "lectures": [
+          {
+            "id": "course-3-sec-4-lec-1",
+            "title": "Prototyping in Figma – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-4-lec-2",
+            "title": "Prototyping in Figma – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-4-lec-3",
+            "title": "Prototyping in Figma – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-4-lec-4",
+            "title": "Prototyping in Figma – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-4-lec-5",
+            "title": "Prototyping in Figma – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-4-lec-6",
+            "title": "Prototyping in Figma – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-4-lec-7",
+            "title": "Prototyping in Figma – Part 7",
+            "duration": "10 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-3-sec-5",
+        "title": "Building Your Case Study",
+        "lectures": [
+          {
+            "id": "course-3-sec-5-lec-1",
+            "title": "Building Your Case Study – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-5-lec-2",
+            "title": "Building Your Case Study – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-5-lec-3",
+            "title": "Building Your Case Study – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-3-sec-5-lec-4",
+            "title": "Building Your Case Study – Part 4",
+            "duration": "15 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "18 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-3-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=11",
+        "rating": 4,
+        "date": "2026-03-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-3-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=12",
+        "rating": 5,
+        "date": "2026-04-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-3-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=13",
+        "rating": 4,
+        "date": "2026-05-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-3-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=14",
+        "rating": 5,
+        "date": "2026-06-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-3-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=15",
+        "rating": 4,
+        "date": "2026-01-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-4",
+    "slug": "digital-marketing-strategy-2026",
+    "title": "Digital Marketing Strategy 2026",
+    "category": "Marketing",
+    "level": "Intermediate",
+    "thumbnail": "https://picsum.photos/seed/digital-marketing/600/400",
+    "banner": "https://picsum.photos/seed/digital-marketing-banner/1200/500",
+    "instructorId": "inst-4",
+    "rating": 4.6,
+    "reviewsCount": 261,
+    "studentsCount": 5033,
+    "duration": "17h 23m",
+    "lecturesCount": 29,
+    "price": 1799,
+    "originalPrice": 3499,
+    "bestseller": true,
+    "status": "Published",
+    "updatedAt": "2026-05-14",
+    "overview": "A practical playbook for growth marketers covering SEO, paid acquisition, email, and analytics, built around real campaign case studies.",
+    "outcomes": [
+      "Plan and execute multi-channel marketing campaigns",
+      "Set up conversion tracking and read analytics dashboards",
+      "Write copy that converts across channels",
+      "Build a repeatable growth experimentation process"
+    ],
+    "curriculum": [
+      {
+        "id": "course-4-sec-1",
+        "title": "Marketing Foundations",
+        "lectures": [
+          {
+            "id": "course-4-sec-1-lec-1",
+            "title": "Marketing Foundations – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-4-sec-1-lec-2",
+            "title": "Marketing Foundations – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-1-lec-3",
+            "title": "Marketing Foundations – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-1-lec-4",
+            "title": "Marketing Foundations – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-1-lec-5",
+            "title": "Marketing Foundations – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-4-sec-2",
+        "title": "SEO & Content Strategy",
+        "lectures": [
+          {
+            "id": "course-4-sec-2-lec-1",
+            "title": "SEO & Content Strategy – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-2-lec-2",
+            "title": "SEO & Content Strategy – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-2-lec-3",
+            "title": "SEO & Content Strategy – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-2-lec-4",
+            "title": "SEO & Content Strategy – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-2-lec-5",
+            "title": "SEO & Content Strategy – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-2-lec-6",
+            "title": "SEO & Content Strategy – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-2-lec-7",
+            "title": "SEO & Content Strategy – Part 7",
+            "duration": "10 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-4-sec-3",
+        "title": "Paid Acquisition",
+        "lectures": [
+          {
+            "id": "course-4-sec-3-lec-1",
+            "title": "Paid Acquisition – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-3-lec-2",
+            "title": "Paid Acquisition – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-3-lec-3",
+            "title": "Paid Acquisition – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-3-lec-4",
+            "title": "Paid Acquisition – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-3-lec-5",
+            "title": "Paid Acquisition – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-3-lec-6",
+            "title": "Paid Acquisition – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-4-sec-4",
+        "title": "Email & Lifecycle Marketing",
+        "lectures": [
+          {
+            "id": "course-4-sec-4-lec-1",
+            "title": "Email & Lifecycle Marketing – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-4-lec-2",
+            "title": "Email & Lifecycle Marketing – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-4-lec-3",
+            "title": "Email & Lifecycle Marketing – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-4-lec-4",
+            "title": "Email & Lifecycle Marketing – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-4-lec-5",
+            "title": "Email & Lifecycle Marketing – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-4-sec-5",
+        "title": "Analytics & Experimentation",
+        "lectures": [
+          {
+            "id": "course-4-sec-5-lec-1",
+            "title": "Analytics & Experimentation – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-5-lec-2",
+            "title": "Analytics & Experimentation – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-5-lec-3",
+            "title": "Analytics & Experimentation – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-5-lec-4",
+            "title": "Analytics & Experimentation – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-5-lec-5",
+            "title": "Analytics & Experimentation – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-4-sec-5-lec-6",
+            "title": "Analytics & Experimentation – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "17 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-4-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=16",
+        "rating": 5,
+        "date": "2026-04-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-4-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=17",
+        "rating": 4,
+        "date": "2026-05-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-4-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=18",
+        "rating": 5,
+        "date": "2026-06-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-4-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=19",
+        "rating": 4,
+        "date": "2026-01-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-4-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=20",
+        "rating": 5,
+        "date": "2026-02-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-5",
+    "slug": "aws-certified-solutions-architect-associate",
+    "title": "AWS Certified Solutions Architect – Associate",
+    "category": "Cloud & DevOps",
+    "level": "Advanced",
+    "thumbnail": "https://picsum.photos/seed/aws-architect/600/400",
+    "banner": "https://picsum.photos/seed/aws-architect-banner/1200/500",
+    "instructorId": "inst-5",
+    "rating": 4.8,
+    "reviewsCount": 308,
+    "studentsCount": 5644,
+    "duration": "22h 12m",
+    "lecturesCount": 36,
+    "price": 3299,
+    "originalPrice": 5999,
+    "bestseller": false,
+    "status": "Published",
+    "updatedAt": "2026-05-15",
+    "overview": "Prepare for the AWS Solutions Architect Associate exam while building real infrastructure: VPCs, load balancers, auto-scaling, and serverless systems.",
+    "outcomes": [
+      "Design highly available architectures on AWS",
+      "Configure VPCs, IAM, and security best practices",
+      "Deploy serverless applications with Lambda and API Gateway",
+      "Pass the AWS Solutions Architect Associate exam"
+    ],
+    "curriculum": [
+      {
+        "id": "course-5-sec-1",
+        "title": "AWS Fundamentals",
+        "lectures": [
+          {
+            "id": "course-5-sec-1-lec-1",
+            "title": "AWS Fundamentals – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-5-sec-1-lec-2",
+            "title": "AWS Fundamentals – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-1-lec-3",
+            "title": "AWS Fundamentals – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-1-lec-4",
+            "title": "AWS Fundamentals – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-1-lec-5",
+            "title": "AWS Fundamentals – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-1-lec-6",
+            "title": "AWS Fundamentals – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-5-sec-2",
+        "title": "Networking & VPC",
+        "lectures": [
+          {
+            "id": "course-5-sec-2-lec-1",
+            "title": "Networking & VPC – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-2-lec-2",
+            "title": "Networking & VPC – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-2-lec-3",
+            "title": "Networking & VPC – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-2-lec-4",
+            "title": "Networking & VPC – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-2-lec-5",
+            "title": "Networking & VPC – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-2-lec-6",
+            "title": "Networking & VPC – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-2-lec-7",
+            "title": "Networking & VPC – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-2-lec-8",
+            "title": "Networking & VPC – Part 8",
+            "duration": "13 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-5-sec-3",
+        "title": "Compute & Storage Services",
+        "lectures": [
+          {
+            "id": "course-5-sec-3-lec-1",
+            "title": "Compute & Storage Services – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-3-lec-2",
+            "title": "Compute & Storage Services – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-3-lec-3",
+            "title": "Compute & Storage Services – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-3-lec-4",
+            "title": "Compute & Storage Services – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-3-lec-5",
+            "title": "Compute & Storage Services – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-3-lec-6",
+            "title": "Compute & Storage Services – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-3-lec-7",
+            "title": "Compute & Storage Services – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-3-lec-8",
+            "title": "Compute & Storage Services – Part 8",
+            "duration": "13 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-3-lec-9",
+            "title": "Compute & Storage Services – Part 9",
+            "duration": "16 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-5-sec-4",
+        "title": "Serverless Architecture",
+        "lectures": [
+          {
+            "id": "course-5-sec-4-lec-1",
+            "title": "Serverless Architecture – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-4-lec-2",
+            "title": "Serverless Architecture – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-4-lec-3",
+            "title": "Serverless Architecture – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-4-lec-4",
+            "title": "Serverless Architecture – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-4-lec-5",
+            "title": "Serverless Architecture – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-4-lec-6",
+            "title": "Serverless Architecture – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-4-lec-7",
+            "title": "Serverless Architecture – Part 7",
+            "duration": "10 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-5-sec-5",
+        "title": "Security & Exam Prep",
+        "lectures": [
+          {
+            "id": "course-5-sec-5-lec-1",
+            "title": "Security & Exam Prep – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-5-lec-2",
+            "title": "Security & Exam Prep – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-5-lec-3",
+            "title": "Security & Exam Prep – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-5-lec-4",
+            "title": "Security & Exam Prep – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-5-lec-5",
+            "title": "Security & Exam Prep – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-5-sec-5-lec-6",
+            "title": "Security & Exam Prep – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "22 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-5-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=21",
+        "rating": 4,
+        "date": "2026-05-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-5-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=22",
+        "rating": 5,
+        "date": "2026-06-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-5-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=23",
+        "rating": 4,
+        "date": "2026-01-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-5-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=24",
+        "rating": 5,
+        "date": "2026-02-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-5-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=25",
+        "rating": 4,
+        "date": "2026-03-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-6",
+    "slug": "javascript-algorithms-and-data-structures",
+    "title": "JavaScript Algorithms and Data Structures",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "thumbnail": "https://picsum.photos/seed/js-algo/600/400",
+    "banner": "https://picsum.photos/seed/js-algo-banner/1200/500",
+    "instructorId": "inst-6",
+    "rating": 4.5,
+    "reviewsCount": 355,
+    "studentsCount": 6255,
+    "duration": "19h 44m",
+    "lecturesCount": 32,
+    "price": 1599,
+    "originalPrice": 2999,
+    "bestseller": false,
+    "status": "Draft",
+    "updatedAt": "2026-05-16",
+    "overview": "Sharpen your problem-solving skills with a deep dive into data structures, algorithms, and interview-style problem sets in JavaScript.",
+    "outcomes": [
+      "Implement core data structures from scratch",
+      "Analyze algorithms with Big-O notation",
+      "Solve common technical interview problems",
+      "Apply recursion, dynamic programming, and graph traversal"
+    ],
+    "curriculum": [
+      {
+        "id": "course-6-sec-1",
+        "title": "Big-O & Problem Solving",
+        "lectures": [
+          {
+            "id": "course-6-sec-1-lec-1",
+            "title": "Big-O & Problem Solving – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-6-sec-1-lec-2",
+            "title": "Big-O & Problem Solving – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-1-lec-3",
+            "title": "Big-O & Problem Solving – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-1-lec-4",
+            "title": "Big-O & Problem Solving – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-1-lec-5",
+            "title": "Big-O & Problem Solving – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-6-sec-2",
+        "title": "Arrays, Stacks & Queues",
+        "lectures": [
+          {
+            "id": "course-6-sec-2-lec-1",
+            "title": "Arrays, Stacks & Queues – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-2-lec-2",
+            "title": "Arrays, Stacks & Queues – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-2-lec-3",
+            "title": "Arrays, Stacks & Queues – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-2-lec-4",
+            "title": "Arrays, Stacks & Queues – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-2-lec-5",
+            "title": "Arrays, Stacks & Queues – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-2-lec-6",
+            "title": "Arrays, Stacks & Queues – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-6-sec-3",
+        "title": "Trees & Graphs",
+        "lectures": [
+          {
+            "id": "course-6-sec-3-lec-1",
+            "title": "Trees & Graphs – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-3-lec-2",
+            "title": "Trees & Graphs – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-3-lec-3",
+            "title": "Trees & Graphs – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-3-lec-4",
+            "title": "Trees & Graphs – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-3-lec-5",
+            "title": "Trees & Graphs – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-3-lec-6",
+            "title": "Trees & Graphs – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-3-lec-7",
+            "title": "Trees & Graphs – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-3-lec-8",
+            "title": "Trees & Graphs – Part 8",
+            "duration": "13 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-6-sec-4",
+        "title": "Sorting & Searching",
+        "lectures": [
+          {
+            "id": "course-6-sec-4-lec-1",
+            "title": "Sorting & Searching – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-4-lec-2",
+            "title": "Sorting & Searching – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-4-lec-3",
+            "title": "Sorting & Searching – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-4-lec-4",
+            "title": "Sorting & Searching – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-4-lec-5",
+            "title": "Sorting & Searching – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-4-lec-6",
+            "title": "Sorting & Searching – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-6-sec-5",
+        "title": "Dynamic Programming",
+        "lectures": [
+          {
+            "id": "course-6-sec-5-lec-1",
+            "title": "Dynamic Programming – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-5-lec-2",
+            "title": "Dynamic Programming – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-5-lec-3",
+            "title": "Dynamic Programming – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-5-lec-4",
+            "title": "Dynamic Programming – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-5-lec-5",
+            "title": "Dynamic Programming – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-5-lec-6",
+            "title": "Dynamic Programming – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-6-sec-5-lec-7",
+            "title": "Dynamic Programming – Part 7",
+            "duration": "10 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "19 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-6-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=26",
+        "rating": 5,
+        "date": "2026-06-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-6-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=27",
+        "rating": 4,
+        "date": "2026-01-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-6-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=28",
+        "rating": 5,
+        "date": "2026-02-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-6-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=29",
+        "rating": 4,
+        "date": "2026-03-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-6-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=30",
+        "rating": 5,
+        "date": "2026-04-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-7",
+    "slug": "complete-node-js-and-express-api-development",
+    "title": "Complete Node.js and Express API Development",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "thumbnail": "https://picsum.photos/seed/node-api/600/400",
+    "banner": "https://picsum.photos/seed/node-api-banner/1200/500",
+    "instructorId": "inst-6",
+    "rating": 4.7,
+    "reviewsCount": 402,
+    "studentsCount": 6866,
+    "duration": "19h 44m",
+    "lecturesCount": 32,
+    "price": 2199,
+    "originalPrice": 3999,
+    "bestseller": true,
+    "status": "Published",
+    "updatedAt": "2026-05-17",
+    "overview": "Build secure, well-tested REST APIs with Node.js, Express, and MongoDB, and deploy them to production with confidence.",
+    "outcomes": [
+      "Design RESTful APIs following best practices",
+      "Implement authentication with JWT and sessions",
+      "Model data with MongoDB and Mongoose",
+      "Write integration tests and deploy to the cloud"
+    ],
+    "curriculum": [
+      {
+        "id": "course-7-sec-1",
+        "title": "Node.js Fundamentals",
+        "lectures": [
+          {
+            "id": "course-7-sec-1-lec-1",
+            "title": "Node.js Fundamentals – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-7-sec-1-lec-2",
+            "title": "Node.js Fundamentals – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-1-lec-3",
+            "title": "Node.js Fundamentals – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-1-lec-4",
+            "title": "Node.js Fundamentals – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-1-lec-5",
+            "title": "Node.js Fundamentals – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-1-lec-6",
+            "title": "Node.js Fundamentals – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-7-sec-2",
+        "title": "Building REST APIs with Express",
+        "lectures": [
+          {
+            "id": "course-7-sec-2-lec-1",
+            "title": "Building REST APIs with Express – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-2-lec-2",
+            "title": "Building REST APIs with Express – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-2-lec-3",
+            "title": "Building REST APIs with Express – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-2-lec-4",
+            "title": "Building REST APIs with Express – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-2-lec-5",
+            "title": "Building REST APIs with Express – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-2-lec-6",
+            "title": "Building REST APIs with Express – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-2-lec-7",
+            "title": "Building REST APIs with Express – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-2-lec-8",
+            "title": "Building REST APIs with Express – Part 8",
+            "duration": "13 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-7-sec-3",
+        "title": "Database Modeling with MongoDB",
+        "lectures": [
+          {
+            "id": "course-7-sec-3-lec-1",
+            "title": "Database Modeling with MongoDB – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-3-lec-2",
+            "title": "Database Modeling with MongoDB – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-3-lec-3",
+            "title": "Database Modeling with MongoDB – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-3-lec-4",
+            "title": "Database Modeling with MongoDB – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-3-lec-5",
+            "title": "Database Modeling with MongoDB – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-3-lec-6",
+            "title": "Database Modeling with MongoDB – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-3-lec-7",
+            "title": "Database Modeling with MongoDB – Part 7",
+            "duration": "10 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-7-sec-4",
+        "title": "Authentication & Security",
+        "lectures": [
+          {
+            "id": "course-7-sec-4-lec-1",
+            "title": "Authentication & Security – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-4-lec-2",
+            "title": "Authentication & Security – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-4-lec-3",
+            "title": "Authentication & Security – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-4-lec-4",
+            "title": "Authentication & Security – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-4-lec-5",
+            "title": "Authentication & Security – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-4-lec-6",
+            "title": "Authentication & Security – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-7-sec-5",
+        "title": "Testing & Deployment",
+        "lectures": [
+          {
+            "id": "course-7-sec-5-lec-1",
+            "title": "Testing & Deployment – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-5-lec-2",
+            "title": "Testing & Deployment – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-5-lec-3",
+            "title": "Testing & Deployment – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-5-lec-4",
+            "title": "Testing & Deployment – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-7-sec-5-lec-5",
+            "title": "Testing & Deployment – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "19 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-7-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=31",
+        "rating": 4,
+        "date": "2026-01-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-7-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=32",
+        "rating": 5,
+        "date": "2026-02-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-7-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=33",
+        "rating": 4,
+        "date": "2026-03-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-7-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=34",
+        "rating": 5,
+        "date": "2026-04-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-7-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=35",
+        "rating": 4,
+        "date": "2026-05-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-8",
+    "slug": "ios-app-development-with-swiftui",
+    "title": "iOS App Development with SwiftUI",
+    "category": "Mobile Development",
+    "level": "Beginner",
+    "thumbnail": "https://picsum.photos/seed/swiftui/600/400",
+    "banner": "https://picsum.photos/seed/swiftui-banner/1200/500",
+    "instructorId": "inst-1",
+    "rating": 4.9,
+    "reviewsCount": 449,
+    "studentsCount": 7477,
+    "duration": "17h 23m",
+    "lecturesCount": 29,
+    "price": 2399,
+    "originalPrice": 4499,
+    "bestseller": false,
+    "status": "Published",
+    "updatedAt": "2026-05-18",
+    "overview": "Learn to design and build native iOS apps with SwiftUI, covering layout, state, networking, and shipping to the App Store.",
+    "outcomes": [
+      "Build responsive layouts with SwiftUI",
+      "Manage state and navigation across screens",
+      "Connect apps to REST APIs",
+      "Prepare and submit an app to the App Store"
+    ],
+    "curriculum": [
+      {
+        "id": "course-8-sec-1",
+        "title": "Swift & SwiftUI Basics",
+        "lectures": [
+          {
+            "id": "course-8-sec-1-lec-1",
+            "title": "Swift & SwiftUI Basics – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-8-sec-1-lec-2",
+            "title": "Swift & SwiftUI Basics – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-1-lec-3",
+            "title": "Swift & SwiftUI Basics – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-1-lec-4",
+            "title": "Swift & SwiftUI Basics – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-1-lec-5",
+            "title": "Swift & SwiftUI Basics – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-1-lec-6",
+            "title": "Swift & SwiftUI Basics – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-8-sec-2",
+        "title": "Layout & Navigation",
+        "lectures": [
+          {
+            "id": "course-8-sec-2-lec-1",
+            "title": "Layout & Navigation – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-2-lec-2",
+            "title": "Layout & Navigation – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-2-lec-3",
+            "title": "Layout & Navigation – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-2-lec-4",
+            "title": "Layout & Navigation – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-2-lec-5",
+            "title": "Layout & Navigation – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-2-lec-6",
+            "title": "Layout & Navigation – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-2-lec-7",
+            "title": "Layout & Navigation – Part 7",
+            "duration": "10 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-8-sec-3",
+        "title": "State Management",
+        "lectures": [
+          {
+            "id": "course-8-sec-3-lec-1",
+            "title": "State Management – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-3-lec-2",
+            "title": "State Management – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-3-lec-3",
+            "title": "State Management – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-3-lec-4",
+            "title": "State Management – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-3-lec-5",
+            "title": "State Management – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-3-lec-6",
+            "title": "State Management – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-8-sec-4",
+        "title": "Networking & Persistence",
+        "lectures": [
+          {
+            "id": "course-8-sec-4-lec-1",
+            "title": "Networking & Persistence – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-4-lec-2",
+            "title": "Networking & Persistence – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-4-lec-3",
+            "title": "Networking & Persistence – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-4-lec-4",
+            "title": "Networking & Persistence – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-4-lec-5",
+            "title": "Networking & Persistence – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-4-lec-6",
+            "title": "Networking & Persistence – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-8-sec-5",
+        "title": "Shipping to the App Store",
+        "lectures": [
+          {
+            "id": "course-8-sec-5-lec-1",
+            "title": "Shipping to the App Store – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-5-lec-2",
+            "title": "Shipping to the App Store – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-5-lec-3",
+            "title": "Shipping to the App Store – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-8-sec-5-lec-4",
+            "title": "Shipping to the App Store – Part 4",
+            "duration": "15 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "17 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-8-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=36",
+        "rating": 5,
+        "date": "2026-02-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-8-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=37",
+        "rating": 4,
+        "date": "2026-03-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-8-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=38",
+        "rating": 5,
+        "date": "2026-04-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-8-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=39",
+        "rating": 4,
+        "date": "2026-05-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-8-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=40",
+        "rating": 5,
+        "date": "2026-06-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-9",
+    "slug": "financial-modeling-valuation-for-startups",
+    "title": "Financial Modeling & Valuation for Startups",
+    "category": "Business",
+    "level": "Advanced",
+    "thumbnail": "https://picsum.photos/seed/financial-modeling/600/400",
+    "banner": "https://picsum.photos/seed/financial-modeling-banner/1200/500",
+    "instructorId": "inst-4",
+    "rating": 4.6,
+    "reviewsCount": 496,
+    "studentsCount": 8088,
+    "duration": "17h 23m",
+    "lecturesCount": 29,
+    "price": 2799,
+    "originalPrice": 4999,
+    "bestseller": false,
+    "status": "Published",
+    "updatedAt": "2026-05-19",
+    "overview": "Build investor-ready financial models from scratch and learn the valuation methods used by VCs and startup finance teams.",
+    "outcomes": [
+      "Build three-statement financial models in Excel",
+      "Forecast revenue, costs, and cash runway",
+      "Apply DCF and comparable company valuation",
+      "Prepare a fundraising-ready financial narrative"
+    ],
+    "curriculum": [
+      {
+        "id": "course-9-sec-1",
+        "title": "Financial Modeling Foundations",
+        "lectures": [
+          {
+            "id": "course-9-sec-1-lec-1",
+            "title": "Financial Modeling Foundations – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-9-sec-1-lec-2",
+            "title": "Financial Modeling Foundations – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-1-lec-3",
+            "title": "Financial Modeling Foundations – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-1-lec-4",
+            "title": "Financial Modeling Foundations – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-1-lec-5",
+            "title": "Financial Modeling Foundations – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-9-sec-2",
+        "title": "Revenue & Cost Forecasting",
+        "lectures": [
+          {
+            "id": "course-9-sec-2-lec-1",
+            "title": "Revenue & Cost Forecasting – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-2-lec-2",
+            "title": "Revenue & Cost Forecasting – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-2-lec-3",
+            "title": "Revenue & Cost Forecasting – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-2-lec-4",
+            "title": "Revenue & Cost Forecasting – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-2-lec-5",
+            "title": "Revenue & Cost Forecasting – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-2-lec-6",
+            "title": "Revenue & Cost Forecasting – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-9-sec-3",
+        "title": "Building the Three Statements",
+        "lectures": [
+          {
+            "id": "course-9-sec-3-lec-1",
+            "title": "Building the Three Statements – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-3-lec-2",
+            "title": "Building the Three Statements – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-3-lec-3",
+            "title": "Building the Three Statements – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-3-lec-4",
+            "title": "Building the Three Statements – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-3-lec-5",
+            "title": "Building the Three Statements – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-3-lec-6",
+            "title": "Building the Three Statements – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-3-lec-7",
+            "title": "Building the Three Statements – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-3-lec-8",
+            "title": "Building the Three Statements – Part 8",
+            "duration": "13 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-9-sec-4",
+        "title": "Valuation Methods",
+        "lectures": [
+          {
+            "id": "course-9-sec-4-lec-1",
+            "title": "Valuation Methods – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-4-lec-2",
+            "title": "Valuation Methods – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-4-lec-3",
+            "title": "Valuation Methods – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-4-lec-4",
+            "title": "Valuation Methods – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-4-lec-5",
+            "title": "Valuation Methods – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-4-lec-6",
+            "title": "Valuation Methods – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-9-sec-5",
+        "title": "Presenting to Investors",
+        "lectures": [
+          {
+            "id": "course-9-sec-5-lec-1",
+            "title": "Presenting to Investors – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-5-lec-2",
+            "title": "Presenting to Investors – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-5-lec-3",
+            "title": "Presenting to Investors – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-9-sec-5-lec-4",
+            "title": "Presenting to Investors – Part 4",
+            "duration": "15 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "17 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-9-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=41",
+        "rating": 4,
+        "date": "2026-03-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-9-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=42",
+        "rating": 5,
+        "date": "2026-04-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-9-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=43",
+        "rating": 4,
+        "date": "2026-05-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-9-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=44",
+        "rating": 5,
+        "date": "2026-06-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-9-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=45",
+        "rating": 4,
+        "date": "2026-01-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-10",
+    "slug": "portrait-photography-from-basics-to-business",
+    "title": "Portrait Photography: From Basics to Business",
+    "category": "Photography",
+    "level": "Beginner",
+    "thumbnail": "https://picsum.photos/seed/portrait-photo/600/400",
+    "banner": "https://picsum.photos/seed/portrait-photo-banner/1200/500",
+    "instructorId": "inst-3",
+    "rating": 4.8,
+    "reviewsCount": 543,
+    "studentsCount": 8699,
+    "duration": "15h 55m",
+    "lecturesCount": 25,
+    "price": 1499,
+    "originalPrice": 2799,
+    "bestseller": true,
+    "status": "Published",
+    "updatedAt": "2026-05-11",
+    "overview": "Master camera fundamentals, natural and studio lighting, and posing direction, then learn to turn portrait photography into a business.",
+    "outcomes": [
+      "Shoot confidently in manual mode",
+      "Use natural and studio lighting for portraits",
+      "Direct and pose subjects naturally",
+      "Price, package, and market a photography business"
+    ],
+    "curriculum": [
+      {
+        "id": "course-10-sec-1",
+        "title": "Camera Fundamentals",
+        "lectures": [
+          {
+            "id": "course-10-sec-1-lec-1",
+            "title": "Camera Fundamentals – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-10-sec-1-lec-2",
+            "title": "Camera Fundamentals – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-1-lec-3",
+            "title": "Camera Fundamentals – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-1-lec-4",
+            "title": "Camera Fundamentals – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-1-lec-5",
+            "title": "Camera Fundamentals – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-10-sec-2",
+        "title": "Lighting for Portraits",
+        "lectures": [
+          {
+            "id": "course-10-sec-2-lec-1",
+            "title": "Lighting for Portraits – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-2-lec-2",
+            "title": "Lighting for Portraits – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-2-lec-3",
+            "title": "Lighting for Portraits – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-2-lec-4",
+            "title": "Lighting for Portraits – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-2-lec-5",
+            "title": "Lighting for Portraits – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-2-lec-6",
+            "title": "Lighting for Portraits – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-10-sec-3",
+        "title": "Posing & Direction",
+        "lectures": [
+          {
+            "id": "course-10-sec-3-lec-1",
+            "title": "Posing & Direction – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-3-lec-2",
+            "title": "Posing & Direction – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-3-lec-3",
+            "title": "Posing & Direction – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-3-lec-4",
+            "title": "Posing & Direction – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-3-lec-5",
+            "title": "Posing & Direction – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-10-sec-4",
+        "title": "Editing Your Portfolio",
+        "lectures": [
+          {
+            "id": "course-10-sec-4-lec-1",
+            "title": "Editing Your Portfolio – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-4-lec-2",
+            "title": "Editing Your Portfolio – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-4-lec-3",
+            "title": "Editing Your Portfolio – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-4-lec-4",
+            "title": "Editing Your Portfolio – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-4-lec-5",
+            "title": "Editing Your Portfolio – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-10-sec-5",
+        "title": "Building a Photography Business",
+        "lectures": [
+          {
+            "id": "course-10-sec-5-lec-1",
+            "title": "Building a Photography Business – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-5-lec-2",
+            "title": "Building a Photography Business – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-5-lec-3",
+            "title": "Building a Photography Business – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-10-sec-5-lec-4",
+            "title": "Building a Photography Business – Part 4",
+            "duration": "15 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "15 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-10-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=46",
+        "rating": 5,
+        "date": "2026-04-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-10-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=47",
+        "rating": 4,
+        "date": "2026-05-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-10-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=48",
+        "rating": 5,
+        "date": "2026-06-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-10-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=49",
+        "rating": 4,
+        "date": "2026-01-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-10-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=50",
+        "rating": 5,
+        "date": "2026-02-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-11",
+    "slug": "ux-research-methods-for-product-teams",
+    "title": "UX Research Methods for Product Teams",
+    "category": "UI/UX Design",
+    "level": "Intermediate",
+    "thumbnail": "https://picsum.photos/seed/ux-research/600/400",
+    "banner": "https://picsum.photos/seed/ux-research-banner/1200/500",
+    "instructorId": "inst-3",
+    "rating": 4.5,
+    "reviewsCount": 590,
+    "studentsCount": 9310,
+    "duration": "12h 20m",
+    "lecturesCount": 20,
+    "price": 1899,
+    "originalPrice": 3299,
+    "bestseller": false,
+    "status": "Draft",
+    "updatedAt": "2026-05-12",
+    "overview": "Learn qualitative and quantitative research methods used by product teams to validate ideas and reduce risk before building.",
+    "outcomes": [
+      "Plan and run user interviews and usability tests",
+      "Synthesize research into actionable insights",
+      "Choose the right method for each product question",
+      "Communicate findings to stakeholders effectively"
+    ],
+    "curriculum": [
+      {
+        "id": "course-11-sec-1",
+        "title": "Research Planning",
+        "lectures": [
+          {
+            "id": "course-11-sec-1-lec-1",
+            "title": "Research Planning – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-11-sec-1-lec-2",
+            "title": "Research Planning – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-1-lec-3",
+            "title": "Research Planning – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-1-lec-4",
+            "title": "Research Planning – Part 4",
+            "duration": "15 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-11-sec-2",
+        "title": "Qualitative Methods",
+        "lectures": [
+          {
+            "id": "course-11-sec-2-lec-1",
+            "title": "Qualitative Methods – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-2-lec-2",
+            "title": "Qualitative Methods – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-2-lec-3",
+            "title": "Qualitative Methods – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-2-lec-4",
+            "title": "Qualitative Methods – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-2-lec-5",
+            "title": "Qualitative Methods – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-2-lec-6",
+            "title": "Qualitative Methods – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-11-sec-3",
+        "title": "Quantitative Methods",
+        "lectures": [
+          {
+            "id": "course-11-sec-3-lec-1",
+            "title": "Quantitative Methods – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-3-lec-2",
+            "title": "Quantitative Methods – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-3-lec-3",
+            "title": "Quantitative Methods – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-3-lec-4",
+            "title": "Quantitative Methods – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-3-lec-5",
+            "title": "Quantitative Methods – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-11-sec-4",
+        "title": "Synthesis & Reporting",
+        "lectures": [
+          {
+            "id": "course-11-sec-4-lec-1",
+            "title": "Synthesis & Reporting – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-4-lec-2",
+            "title": "Synthesis & Reporting – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-4-lec-3",
+            "title": "Synthesis & Reporting – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-4-lec-4",
+            "title": "Synthesis & Reporting – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-11-sec-4-lec-5",
+            "title": "Synthesis & Reporting – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "12 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-11-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=51",
+        "rating": 4,
+        "date": "2026-05-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-11-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=52",
+        "rating": 5,
+        "date": "2026-06-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-11-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=53",
+        "rating": 4,
+        "date": "2026-01-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-11-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=54",
+        "rating": 5,
+        "date": "2026-02-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-11-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=55",
+        "rating": 4,
+        "date": "2026-03-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  },
+  {
+    "id": "course-12",
+    "slug": "docker-kubernetes-the-practical-guide",
+    "title": "Docker & Kubernetes: The Practical Guide",
+    "category": "Cloud & DevOps",
+    "level": "Intermediate",
+    "thumbnail": "https://picsum.photos/seed/docker-k8s/600/400",
+    "banner": "https://picsum.photos/seed/docker-k8s-banner/1200/500",
+    "instructorId": "inst-5",
+    "rating": 4.7,
+    "reviewsCount": 637,
+    "studentsCount": 9921,
+    "duration": "19h 37m",
+    "lecturesCount": 31,
+    "price": 2599,
+    "originalPrice": 4699,
+    "bestseller": false,
+    "status": "Published",
+    "updatedAt": "2026-05-13",
+    "overview": "Containerize applications with Docker and orchestrate them at scale with Kubernetes, using real deployment pipelines throughout.",
+    "outcomes": [
+      "Containerize applications with Docker",
+      "Deploy and scale workloads on Kubernetes",
+      "Set up CI/CD pipelines for container deployments",
+      "Debug and monitor containerized applications"
+    ],
+    "curriculum": [
+      {
+        "id": "course-12-sec-1",
+        "title": "Docker Fundamentals",
+        "lectures": [
+          {
+            "id": "course-12-sec-1-lec-1",
+            "title": "Docker Fundamentals – Part 1",
+            "duration": "6 min",
+            "preview": true
+          },
+          {
+            "id": "course-12-sec-1-lec-2",
+            "title": "Docker Fundamentals – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-1-lec-3",
+            "title": "Docker Fundamentals – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-1-lec-4",
+            "title": "Docker Fundamentals – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-1-lec-5",
+            "title": "Docker Fundamentals – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-1-lec-6",
+            "title": "Docker Fundamentals – Part 6",
+            "duration": "7 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-12-sec-2",
+        "title": "Docker Compose & Networking",
+        "lectures": [
+          {
+            "id": "course-12-sec-2-lec-1",
+            "title": "Docker Compose & Networking – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-2-lec-2",
+            "title": "Docker Compose & Networking – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-2-lec-3",
+            "title": "Docker Compose & Networking – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-2-lec-4",
+            "title": "Docker Compose & Networking – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-2-lec-5",
+            "title": "Docker Compose & Networking – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-12-sec-3",
+        "title": "Kubernetes Core Concepts",
+        "lectures": [
+          {
+            "id": "course-12-sec-3-lec-1",
+            "title": "Kubernetes Core Concepts – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-3-lec-2",
+            "title": "Kubernetes Core Concepts – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-3-lec-3",
+            "title": "Kubernetes Core Concepts – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-3-lec-4",
+            "title": "Kubernetes Core Concepts – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-3-lec-5",
+            "title": "Kubernetes Core Concepts – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-3-lec-6",
+            "title": "Kubernetes Core Concepts – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-3-lec-7",
+            "title": "Kubernetes Core Concepts – Part 7",
+            "duration": "10 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-3-lec-8",
+            "title": "Kubernetes Core Concepts – Part 8",
+            "duration": "13 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-12-sec-4",
+        "title": "Deployments, Services & Scaling",
+        "lectures": [
+          {
+            "id": "course-12-sec-4-lec-1",
+            "title": "Deployments, Services & Scaling – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-4-lec-2",
+            "title": "Deployments, Services & Scaling – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-4-lec-3",
+            "title": "Deployments, Services & Scaling – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-4-lec-4",
+            "title": "Deployments, Services & Scaling – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-4-lec-5",
+            "title": "Deployments, Services & Scaling – Part 5",
+            "duration": "18 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-4-lec-6",
+            "title": "Deployments, Services & Scaling – Part 6",
+            "duration": "7 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-4-lec-7",
+            "title": "Deployments, Services & Scaling – Part 7",
+            "duration": "10 min",
+            "preview": false
+          }
+        ]
+      },
+      {
+        "id": "course-12-sec-5",
+        "title": "CI/CD & Monitoring",
+        "lectures": [
+          {
+            "id": "course-12-sec-5-lec-1",
+            "title": "CI/CD & Monitoring – Part 1",
+            "duration": "6 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-5-lec-2",
+            "title": "CI/CD & Monitoring – Part 2",
+            "duration": "9 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-5-lec-3",
+            "title": "CI/CD & Monitoring – Part 3",
+            "duration": "12 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-5-lec-4",
+            "title": "CI/CD & Monitoring – Part 4",
+            "duration": "15 min",
+            "preview": false
+          },
+          {
+            "id": "course-12-sec-5-lec-5",
+            "title": "CI/CD & Monitoring – Part 5",
+            "duration": "18 min",
+            "preview": false
+          }
+        ]
+      }
+    ],
+    "includes": [
+      "19 hours on-demand video",
+      "Downloadable resources",
+      "Full lifetime access",
+      "Access on mobile and desktop",
+      "Certificate of completion"
+    ],
+    "reviews": [
+      {
+        "id": "course-12-rev-1",
+        "studentName": "Aisha Khan",
+        "avatar": "https://i.pravatar.cc/100?img=56",
+        "rating": 5,
+        "date": "2026-06-11",
+        "comment": "The explanations were incredibly clear and the projects felt genuinely useful for my job."
+      },
+      {
+        "id": "course-12-rev-2",
+        "studentName": "Tom Reilly",
+        "avatar": "https://i.pravatar.cc/100?img=57",
+        "rating": 4,
+        "date": "2026-01-12",
+        "comment": "Best course I've taken on the topic. The instructor explains the why, not just the how."
+      },
+      {
+        "id": "course-12-rev-3",
+        "studentName": "Grace Lin",
+        "avatar": "https://i.pravatar.cc/100?img=58",
+        "rating": 5,
+        "date": "2026-02-13",
+        "comment": "Well paced and the assignments actually stretched me. Would recommend to anyone starting out."
+      },
+      {
+        "id": "course-12-rev-4",
+        "studentName": "Carlos Mendes",
+        "avatar": "https://i.pravatar.cc/100?img=59",
+        "rating": 4,
+        "date": "2026-03-14",
+        "comment": "Some sections moved fast but the resources provided filled the gaps nicely."
+      },
+      {
+        "id": "course-12-rev-5",
+        "studentName": "Nadia Petrova",
+        "avatar": "https://i.pravatar.cc/100?img=60",
+        "rating": 5,
+        "date": "2026-04-15",
+        "comment": "Exactly what I needed to level up at work. Practical, current, and well structured."
+      }
+    ]
+  }
+]

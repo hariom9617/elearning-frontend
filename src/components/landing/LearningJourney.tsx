@@ -1,0 +1,34 @@
+import { ClipboardList, PlayCircle, Rocket, Search } from "lucide-react"
+
+const steps = [
+  { icon: Search, title: "Find your course", description: "Search by topic, skill, or career goal and compare course previews." },
+  { icon: ClipboardList, title: "Enroll & plan", description: "Pick a schedule that works for you — self-paced or with live sessions." },
+  { icon: PlayCircle, title: "Learn by building", description: "Work through lessons and real projects with instructor feedback." },
+  { icon: Rocket, title: "Get certified", description: "Finish strong, earn your certificate, and add it straight to your resume." },
+]
+
+export function LearningJourney() {
+  return (
+    <section className="bg-white py-20">
+      <div className="container-page">
+        <div className="mb-14 text-center">
+          <p className="mb-2 text-sm font-bold uppercase tracking-wide text-brand-600">How it works</p>
+          <h2 className="text-2xl font-extrabold text-ink-900 sm:text-3xl">Your learning journey</h2>
+        </div>
+        <div className="relative grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="absolute top-8 left-0 right-0 hidden h-px bg-ink-300/25 lg:block" />
+          {steps.map((step, i) => (
+            <div key={step.title} className="relative flex flex-col items-center text-center">
+              <span className="relative z-10 flex h-16 w-16 items-center justify-center rounded-full bg-brand-600 text-white shadow-card">
+                <step.icon size={26} />
+              </span>
+              <span className="mt-4 text-xs font-bold text-brand-600">STEP {i + 1}</span>
+              <h3 className="mt-1 font-bold text-ink-900">{step.title}</h3>
+              <p className="mt-2 max-w-[220px] text-sm text-ink-500">{step.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
